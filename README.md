@@ -1,67 +1,40 @@
-# Hi, I'm Bart Goodell 👋  
+# Hi, I'm Bart Goodell 👋
 
-### 🚀 Data Scientist | Personal Trainer | Lifelong Learner  
+### Data Scientist · Health & Business Analytics
 
-With a background in **mathematics (BA, SFSU)** and a **Master’s in Data Science (Lewis University)**, I bring decades of experience in coaching and performance optimization into the world of **data-driven problem solving**.  
+I use Python, SQL, and public data to investigate practical health and business questions and build tools that make the results useful.
 
-I’m passionate about:
-- 📊 Building predictive models for real-world health and business challenges  
-- ☁️ Working with modern data ecosystems (AWS, Azure, Hadoop, Spark)  
-- 🤖 Exploring deep learning applications in health, fitness, and beyond  
-- 💪 Helping people over 45 reclaim strength and vitality through science-based training  
+I have a **BA in Mathematics from San Francisco State University** and a **Master's in Data Science from Lewis University**. My background in coaching and performance work informs how I frame problems, explain findings, and connect analysis to decisions.
 
----
+## Featured Projects
 
-### 🔧 Tech Stack
-- **Languages**: Python, SQL  
-- **Data Science & ML**: Pandas, NumPy, Scikit-Learn, TensorFlow  
-- **Big Data & Cloud**: Hadoop, Spark, AWS, Azure  
-- **Visualization**: Matplotlib, Seaborn, Tableau  
-## 🔧 Tech Stack  
+### 🍔 [McDonald's White Space](https://github.com/BartGoodell/mcd-site-selection)
 
-## 🔧 Tech Stack
+A rebuild of my 2020 capstone: a public-data pipeline and market screen covering **29,901 Census ZIP Code Tabulation Areas**. Demographic, workplace-employment, and road features reduced count-prediction loss by about **35% versus a population-only baseline**, evaluated on held-out states.
 
-<!-- Core DS/ML -->
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+The repository includes the pipeline, model comparisons, sensitivity checks, and limitations. Claude and ChatGPT developed models separately and re-scored each other's predictions, with decisions documented throughout. The output identifies markets for investigation; site feasibility and profitability require further work.
 
-<!-- Data / Cloud -->
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
-![Hadoop](https://img.shields.io/badge/Apache_Hadoop-66CCFF?style=for-the-badge&logo=apachehadoop&logoColor=black)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=for-the-badge&logo=microsoft-azure&logoColor=white)
+### 💵 [ACA Premiums & ICHRA Budget Checker](https://aca-premiums-py2027-frank.bart-goodell-9813.chatgpt.site/?age=40&budget=600)
 
-<!-- Viz & Tools -->
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+An interactive prototype exploring CMS 2027 marketplace premium data and illustrative employer health-insurance budget comparisons. The supporting dbt and BigQuery pipeline is in development.
 
+### 🩸 [GlucoTrack: My Analysis and Notebooks](https://github.com/BartGoodell/SDS-CP035-gluco-track/tree/main/beginner/submissions/team-members/BartGoodell)
 
----
+My contribution to a SuperDataScience community project using CDC diabetes health-indicator data: exploratory analysis, preprocessing, class-imbalance handling, and comparisons of classification models.
 
-### 📂 Featured Projects
-- 🍔 **[McDonald's White Space](https://github.com/BartGoodell/mcd-site-selection)** — A national screen of 29,901 Census ZIP areas using demographic and workplace-jobs data; Claude and ChatGPT built models independently and re-scored each other's work.  
-- 🩺 **[Diabetes Prediction Model](https://github.com/BartGoodell/SDS-CP035-gluco-track)** — Logistic regression & tree-based models on CDC dataset  
-- 🏋️ **AI Nutrition Agent (in progress)** — Personalized diet planning using Metabolic Typing concepts  
-- 📈 **Trading Bot (prototype)** — Python + TD Ameritrade API for automated options trading  
+## Tech Stack
 
----
+**Analysis and modeling:** Python, SQL, pandas, NumPy, scikit-learn  
+**Development and communication:** Git, Jupyter, Tableau
 
-### 🌱 Currently
-- Enhancing my portfolio with applied data science projects  
-- Exploring AI in fitness & nutrition  
-- Documenting my journey on GitHub  
+## Current Work
 
----
+- Reviewing opportunity-screening rules and validating the McDonald's shortlist.
+- Developing the ACA marketplace data pipeline with dbt and BigQuery.
+- Continuing CNN and RNN experiments.
+- Exploring an AI-assisted nutrition planning tool.
 
-### 📫 Connect with Me
-- 🌐 [LinkedIn](https://www.linkedin.com/in/bart-goodell-08213311/)  
-- 📧 bart@bartgoodell.com  
+## Connect
 
----
+- [LinkedIn](https://www.linkedin.com/in/bart-goodell-08213311/)
+- bart@bartgoodell.com
