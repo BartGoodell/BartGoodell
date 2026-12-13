@@ -46,6 +46,7 @@ I’m passionate about:
 ---
 
 ### 📂 Featured Projects
+- 🍔 **[McDonald's White Space](https://github.com/BartGoodell/mcd-site-selection)** — A national screen of 29,901 Census ZIP areas using demographic and workplace-jobs data; Claude and ChatGPT built models independently and re-scored each other's work.  
 - 🩺 **[Diabetes Prediction Model](https://github.com/BartGoodell/SDS-CP035-gluco-track)** — Logistic regression & tree-based models on CDC dataset  
 - 🏋️ **AI Nutrition Agent (in progress)** — Personalized diet planning using Metabolic Typing concepts  
 - 📈 **Trading Bot (prototype)** — Python + TD Ameritrade API for automated options trading  
